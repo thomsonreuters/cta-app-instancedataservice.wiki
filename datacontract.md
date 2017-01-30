@@ -1,5 +1,6 @@
 # Instance DataService for Compass Test Automation
-[Readme](README.md) | [Rest API](RESTAPI.md) | [DataModel](DATAMODEL.md) | [DataContract](DATACONTRACT.md) | [Document](DOCUMENTATION.md) |[Configuration](CONFIGURATION.md)| [Sequence Diagrams](https://www.lucidchart.com/documents/edit/9980627b-2d6c-4a15-b610-235575b8801e)
+[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-instancedataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) |[Configuration](configuration)| [Sequence Diagrams](sequencdiagram)
+
 
 ## Instance Data Contracts
 

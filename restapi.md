@@ -2,7 +2,7 @@
 [Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-instancedataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) |[Configuration](configuration)| [Sequence Diagrams](sequencdiagram)
 
 
-## Instance Application Program Interface
+## Instance Data Service Application Program Interface
 
 ### Rest API
 * [Create a new Instance](#create-a-new-instance)

@@ -1,16 +1,17 @@
 Instance DataService Wiki
+====
 
 Our open source community's Wiki focuses on answering your questions about learning to code and make you more understand in CTA-OSS. We also cover in detail our:
 
-REST API
+### REST API
 
 
-Data Contract
+### Data Contract
 
 
-Configuration
+### Configuration
 
 
-Document
+### Document
 
-Sequence Diagram
+### Sequence Diagram

@@ -20,5 +20,5 @@ A [Sequence Diagrams](sequencediagram) is an interaction diagram that shows how 
 
 
 ------
-Back to [Instance Dataservice's GitLab](https://git.sami.int.thomsonreuters.com/compass/cta-app-instnacedataservice/blob/master/README.md)
+Back to [Instance Dataservice's GitLab](https://git.sami.int.thomsonreuters.com/compass/cta-app-instancedataservice/blob/master/README.md)
 This code is running live at [CTA-OSS.com](https://www.). We also have [CTA Central Document](https://git.sami.int.thomsonreuters.com/compass/cta) 
